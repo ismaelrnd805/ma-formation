@@ -1,1 +1,0 @@
-Texte qui contiet le secret qu'on de place pas dans le depos, le git doit l'ignorer.
