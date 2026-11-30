@@ -1,4 +1,3 @@
-Version principal
-Bienvenue sur le site
+Version expérimentale
 Nous avons fait un switch de feature-text
 Ajoute d'une troisième ligne toujours dans le branche feature-txt.
