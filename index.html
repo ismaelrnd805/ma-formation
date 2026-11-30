@@ -5,13 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fondation Web Versioning</title>
     <style>
-      ul {
-        display: flex;
+      @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
       }
-      li {
-        list-style: none;
-        padding: 4px;
-        flex-direction: row;
+
+      header {
+        background-color: #333;
+        color: #fff;
+        padding: 1rem 0;
+      }
+
+      nav ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-around;
+      }
+
+      nav li {
+        cursor: pointer;
+      }
+
+      nav .logo {
+        font-weight: bold;
+      }
+
+      nav .link.active {
+        text-decoration: underline;
+      }
+
+      .containt {
+        padding: 5rem;
+        max-width: 800px;
+        margin: 2rem auto;
+        padding: 1rem;
+        background-color: #fff;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin-bottom: 1rem;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        line-height: 1.6;
+      }
+
+      ul li {
+        margin-bottom: 0.5rem;
       }
     </style>
   </head>
@@ -40,6 +89,30 @@
         fichiers.
       </p>
       <p>Apres avoir modifier le fichier on vas verifier les changements du dépô</p>
+      <h2>Commande utile à retenir :</h2>
+      <p>
+        <ul>
+          <li>git init : Initialise un nouveau dépôt Git</li>
+          <li>git add : Ajoute des fichiers au suivi de Git</li>
+          <li>git commit : Enregistre les modifications dans le dépôt</li>
+          <li>git status : Affiche l'état des fichiers dans le dépôt</li>
+        </ul>
+      </p>
+      <h2>Fusion et resolution de conflits</h2>
+      <p>
+        <ul>
+          <li>git merge <branch> : Fusionne les branches _ tu fusionnes TOUS dans celle où tu es</li>
+           <li>Procédure canonique: `git switch main` puis `git merge feature-menu`. Toujours dans cet ordre.</li>
+           <li>Message : `git merge feature-menu -m "…"` fournit ton message et évite l'éditeur ; sans `-m`, Git propose un message prêt (« Merge branch 'feature-menu' ») — accepte-le (`:wq` dans Vim).</li>
+          <li>git pull : Récupère les modifications depuis un dépôt distant</li>
+          <li>git push : Envoie les modifications vers un dépôt distant</li>
+          <li>git merge --abort : Annule une fusion en cours</li>
+
+          <h3>Resolution de conflits</h3>
+          <p>Le git ne gere automatiquement les conflits que dans certains cas</p>
+          <p>Il dit les conflits entre la version actuelle et la version en conflit et pour le résoudre il faut effacer la version incorect et fait un git add puis git commit</p>
+        </ul>
+      </p>
     </div>
   </body>
 </html>
